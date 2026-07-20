@@ -1,0 +1,51 @@
+text,category
+What are your business hours?,general_faq
+What is your shipping policy?,general_faq
+How long does shipping take?,general_faq
+Do you offer free shipping?,general_faq
+What is your return policy?,general_faq
+How do I contact customer support?,general_faq
+What is your warranty policy?,general_faq
+How long is the warranty?,general_faq
+What products do you sell?,general_faq
+Do you have physical store locations?,general_faq
+What payment methods do you accept?,general_faq
+How can I track my order?,general_faq
+What is your privacy policy?,general_faq
+Do you ship internationally?,general_faq
+What are your terms of service?,general_faq
+How do I update my account information?,general_faq
+What is your cancellation policy?,general_faq
+Do you offer gift cards?,general_faq
+How do I unsubscribe from emails?,general_faq
+What is your price match guarantee?,general_faq
+How do I file a complaint?,general_faq
+What are your contact details?,general_faq
+Do you have a loyalty program?,general_faq
+How do I reset my password?,general_faq
+What is your email address?,general_faq
+Can I change my order after placing it?,general_faq
+Do you offer installation services?,general_faq
+What is your damage policy?,general_faq
+How do I apply a discount code?,general_faq
+What is your restocking fee?,general_faq
+I paid for premium but cannot access premium features,billing
+My subscription payment went through but I still cannot use premium,billing
+I am being charged for premium but do not have access,billing
+How do I get access to my premium subscription,billing
+My premium purchase is not reflected in my account,billing
+I bought premium but the purchase is not showing,billing
+Why am I being billed for premium when I cannot use it,billing
+I upgraded to premium but still see the basic plan,billing
+Payment was successful but my account still shows basic plan,billing
+I was charged for premium subscription but features are locked,billing
+How do I contact support,general_faq
+What is the return policy for electronics,general_faq
+Do you offer international shipping,general_faq
+What are the store operating hours,general_faq
+How do I track my package,general_faq
+What payment methods are accepted,general_faq
+Can I cancel my order,general_faq
+What is the warranty period,general_faq
+How do I create an account,general_faq
+Where are your store locations,general_faq

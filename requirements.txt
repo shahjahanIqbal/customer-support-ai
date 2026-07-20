@@ -1,0 +1,43 @@
+# --- Core web framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic[email]==2.9.2
+python-dotenv==1.0.1
+
+# --- Auth ---
+pyjwt==2.9.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# --- LangChain / orchestration ---
+langchain==0.3.1
+langchain-community==0.3.1
+langgraph==0.2.28
+
+# --- Vector database ---
+chromadb==0.5.5
+faiss-cpu==1.8.0.post1
+
+# --- Embeddings / NLP ---
+sentence-transformers==3.1.1
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# --- LLM SDKs ---
+openai==1.51.0
+google-generativeai==0.8.2
+huggingface_hub>=0.25.0
+
+# --- Document processing ---
+pypdf==4.3.1
+pandas==2.2.2
+
+# --- Databases ---
+pymongo==4.9.1
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+
+# --- Utilities ---
+requests==2.32.3
+numpy==1.26.4

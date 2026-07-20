@@ -1,0 +1,72 @@
+{
+  "took": 14641,
+  "timed_out": false,
+  "_shards": {
+    "total": 5,
+    "successful": 5,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 16441818,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+      {
+        "_index": "complaint-public-v1",
+        "_id": "9999997",
+        "_score": 1.0,
+        "_source": {
+          "product": "Credit reporting or other personal consumer reports",
+          "complaint_what_happened": "",
+          "date_sent_to_company": "2024-09-03T22:42:56.000Z",
+          "issue": "Improper use of your report",
+          "sub_product": "Credit reporting",
+          "zip_code": "33060",
+          "tags": null,
+          "has_narrative": false,
+          "complaint_id": "9999997",
+          "timely": "Yes",
+          "company_response": "Closed with non-monetary relief",
+          "submitted_via": "Web",
+          "company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+          "date_received": "2024-09-03T22:42:53.000Z",
+          "state": "FL",
+          "company_public_response": "Company has responded to the consumer and the CFPB and chooses not to provide a public response",
+          "sub_issue": "Reporting company used your report improperly"
+        },
+        "sort": [
+          1.0,
+          "9999997"
+        ]
+      },
+      {
+        "_index": "complaint-public-v1",
+        "_id": "9999996",
+        "_score": 1.0,
+        "_source": {
+          "product": "Credit reporting or other personal consumer reports",
+          "complaint_what_happened": "",
+          "date_sent_to_company": "2024-09-03T22:42:56.000Z",
+          "issue": "Improper use of your report",
+          "sub_product": "Credit reporting",
+          "zip_code": "33060",
+          "tags": null,
+          "has_narrative": false,
+          "complaint_id": "9999996",
+          "timely": "Yes",
+          "company_response": "Closed with non-monetary relief",
+          "submitted_via": "Web",
+          "company": "EQUIFAX, INC.",
+          "date_received": "2024-09-03T22:42:53.000Z",
+          "state": "FL",
+          "company_public_response": null,
+          "sub_issue": "Reporting company used your report improperly"
+        },
+        "sort": [
+          1.0,
+          "9999996"
+        ]
+      },
